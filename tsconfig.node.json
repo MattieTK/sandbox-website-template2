@@ -27,6 +27,7 @@
 		}
 	},
 	"include": [
-		"vite.config.ts"
+		"vite.config.ts",
+		"cloudflare.config.ts"
 	]
 }
